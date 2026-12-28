@@ -27,5 +27,5 @@ Areas of Interest
 
 Contact
 
-• LinkedIn: https://www.linkedin.com/in/m-umer007/
+• LinkedIn: https://www.linkedin.com/in/m-umer002/
 • Email: hafizumer083@gmail.com
