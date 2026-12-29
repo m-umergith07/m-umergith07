@@ -2,7 +2,7 @@ Hi, I'm Muhammad Umer.
 I focus on data science, machine learning, and data engineering, with a background in software development. My primary work involves time-series forecasting, statistical modeling, and working with large-scale economic datasets.
 
 ## Projects
-- [SBP Monetary Policy Q&A](https://github.com/m-umergith07/sbp-policy-rag): RAG app using FastAPI and Gemini. [Live demo](https://your-link.vercel.app)
+- [SBP Monetary Policy Q&A](https://github.com/m-umergith07/sbp-policy-rag): RAG app using FastAPI and Gemini. [Live demo](https://sbp-policy-rag.vercel.app/)
 - [CPI Inflation Forecasting](https://github.com/m-umergith07/pakistan-inflation-forecasting): Ridge Regression and Random Forest
 - [LSTM Forecaster](https://github.com/m-umergith07/pytorch-timeseries-forecaster): time-series model in PyTorch
 - [Economic Data ETL](https://github.com/m-umergith07/economic-data-etl-pipeline): Python and SQLite pipeline
